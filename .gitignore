@@ -1,0 +1,13 @@
+# SQL Server backups / data files — too large, not for version control
+*.bak
+*.mdf
+*.ldf
+*.ndf
+
+# Reports / documents
+*.docx
+*.pdf
+
+# OS / IDE
+.DS_Store
+.vscode/
